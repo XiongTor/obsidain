@@ -196,6 +196,10 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "Diary/diary/2026-12-01 星期二.md",
+    "Diary/week/2026年第49周-2026-11-30.md",
+    "Diary/week/2026年第48周-2026-11-23.md",
+    "Home.md",
     "project/Rosaceae_fruit_type/02-tree_and_time/02-2-mcmctree简介.md",
     "project/Rosaceae_fruit_type/02-tree_and_time/02-1-treePL流程简介.md",
     "project/Rosaceae_ILS/1.数据收集与建树/Orthofinder.md",
@@ -203,7 +207,6 @@
     "project/Rosaceae_ILS/3.CALL SNP/同源序列比对到参考基因组.md",
     "project/Rosaceae_ILS/流程记录/orthofinder.md",
     "project/Rosaceae_ILS/4.KEGG与GO富集/KEGG  GO  富集.md",
-    "Home.md",
     "Diary/diary/2026-11-28 星期六.md",
     "Diary/diary/2026-11-27 星期五.md",
     "imag/02-1-treePL流程简介/file-20261127202951444.png",
@@ -218,7 +221,6 @@
     "project/Rosaceae_fruit_type/01-data_download/PyNCBIminer_NG批量抓取下载叶绿体数据.md",
     "project/Rosaceae_fruit_type/01-data_download",
     "project/Rosaceae_fruit_type/ags353流程记录.md",
-    "Diary/week/2026年第48周-2026-11-23.md",
     "Diary/week/2026年第47周-2026-11-16.md",
     "project/Rosaceae_ILS/2.核质冲突/PhyloNetwork.md",
     "Diary/diary/2026-11-17 星期二.md",
@@ -240,8 +242,6 @@
     "imag/Pyphlawd assigned the same marker to different clusters/file-20261117145459475.png",
     "project/Genome_assmble/01-基因组survey评估(1).md",
     "project/Genome_assmble/00_前言_封面与总览.md",
-    "project/Genome_assmble/01-基因组survey评估.md",
-    "project/Genome_assmble/04_基因组注释.md",
     "project/Rosaceae_ILS/Rosaceae_cytonuclear_大纲导图.canvas"
   ]
 }
