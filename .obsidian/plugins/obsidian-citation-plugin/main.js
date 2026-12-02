@@ -14609,7 +14609,7 @@ if (typeof commonjsRequire !== 'undefined' && commonjsRequire.extensions) {
 var CitationEvents = /** @class */ (function (_super) {
     __extends(CitationEvents, _super);
     function CitationEvents() {
-        return _super !== null && _super.apply(this, arguments) || this;
+        return Reflect.construct(_super, arguments, new.target || CitationEvents);
     }
     CitationEvents.prototype.on = function (name, callback, ctx) {
         return _super.prototype.on.call(this, name, callback, ctx);
@@ -14627,7 +14627,7 @@ var CitationEvents = /** @class */ (function (_super) {
 var SearchModal = /** @class */ (function (_super) {
     __extends(SearchModal, _super);
     function SearchModal(app, plugin) {
-        var _this = _super.call(this, app) || this;
+        var _this = Reflect.construct(_super, [app], new.target || SearchModal);
         _this.limit = 50;
         _this.plugin = plugin;
         _this.resultContainerEl.addClass('zoteroModalResults');
@@ -14751,7 +14751,7 @@ var SearchModal = /** @class */ (function (_super) {
 var OpenNoteModal = /** @class */ (function (_super) {
     __extends(OpenNoteModal, _super);
     function OpenNoteModal(app, plugin) {
-        var _this = _super.call(this, app, plugin) || this;
+        var _this = Reflect.construct(_super, [app, plugin], new.target || OpenNoteModal);
         _this.setInstructions([
             { command: '↑↓', purpose: 'to navigate' },
             { command: '↵', purpose: 'to open literature note' },
@@ -14790,7 +14790,7 @@ var OpenNoteModal = /** @class */ (function (_super) {
 var InsertNoteLinkModal = /** @class */ (function (_super) {
     __extends(InsertNoteLinkModal, _super);
     function InsertNoteLinkModal(app, plugin) {
-        var _this = _super.call(this, app, plugin) || this;
+        var _this = Reflect.construct(_super, [app, plugin], new.target || InsertNoteLinkModal);
         _this.setInstructions([
             { command: '↑↓', purpose: 'to navigate' },
             { command: '↵', purpose: 'to insert literature note reference' },
@@ -14807,7 +14807,7 @@ var InsertNoteLinkModal = /** @class */ (function (_super) {
 var InsertNoteContentModal = /** @class */ (function (_super) {
     __extends(InsertNoteContentModal, _super);
     function InsertNoteContentModal(app, plugin) {
-        var _this = _super.call(this, app, plugin) || this;
+        var _this = Reflect.construct(_super, [app, plugin], new.target || InsertNoteContentModal);
         _this.setInstructions([
             { command: '↑↓', purpose: 'to navigate' },
             {
@@ -14827,7 +14827,7 @@ var InsertNoteContentModal = /** @class */ (function (_super) {
 var InsertCitationModal = /** @class */ (function (_super) {
     __extends(InsertCitationModal, _super);
     function InsertCitationModal(app, plugin) {
-        var _this = _super.call(this, app, plugin) || this;
+        var _this = Reflect.construct(_super, [app, plugin], new.target || InsertCitationModal);
         _this.setInstructions([
             { command: '↑↓', purpose: 'to navigate' },
             { command: '↵', purpose: 'to insert Markdown citation' },
@@ -49918,7 +49918,7 @@ var CitationsPluginSettings = /** @class */ (function () {
 var CitationSettingTab = /** @class */ (function (_super) {
     __extends(CitationSettingTab, _super);
     function CitationSettingTab(app, plugin) {
-        var _this = _super.call(this, app, plugin) || this;
+        var _this = Reflect.construct(_super, [app, plugin], new.target || CitationSettingTab);
         _this.plugin = plugin;
         return _this;
     }
@@ -50169,7 +50169,7 @@ var promiseWorker = PromiseWorker;
 var NoticeExt = /** @class */ (function (_super) {
     __extends(NoticeExt, _super);
     function NoticeExt() {
-        return _super !== null && _super.apply(this, arguments) || this;
+        return Reflect.construct(_super, arguments, new.target || NoticeExt);
     }
     NoticeExt.DISAPPEARING_CLASS = 'mod-disappearing';
     return NoticeExt;
@@ -85514,7 +85514,7 @@ var WorkerFactory = createInlineWorkerFactory(/* rollup-plugin-web-worker-loader
 var CitationPlugin = /** @class */ (function (_super) {
     __extends(CitationPlugin, _super);
     function CitationPlugin() {
-        var _this = _super !== null && _super.apply(this, arguments) || this;
+        var _this = Reflect.construct(_super, arguments, new.target || CitationPlugin);
         // Template compilation options
         _this.templateSettings = {
             noEscape: true,
