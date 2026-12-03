@@ -81,8 +81,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "d55ffe5fddc1bba1",
@@ -180,8 +179,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 234.5,
-    "collapsed": true
+    "width": 234.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -198,14 +196,15 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "Diary/diary/2026-12-03 星期四.md",
     "project/Rosaceae_ILS/流程记录/模拟数据测试单个基因的ILS强度.md",
-    "references/@To include or not to include_ The impact of gene filtering on species tree estimation methods_2018.md",
+    "Diary/diary/2026-12-01 星期二.md",
     "Home.md",
+    "references/@To include or not to include_ The impact of gene filtering on species tree estimation methods_2018.md",
     "project/Rosaceae_ILS/流程记录/AGS353.md",
     "project/Rosaceae_ILS/思绪衍生.md",
     "project/Rosaceae_ILS/全部代做事项汇总---2026.02.08-04.01.md",
     "project/Rosaceae_ILS/大纲.md",
-    "Diary/diary/2026-12-01 星期二.md",
     "Diary/week/2026年第49周-2026-11-30.md",
     "Diary/week/2026年第48周-2026-11-23.md",
     "project/Rosaceae_fruit_type/02-tree_and_time/02-2-mcmctree简介.md",
@@ -231,7 +230,6 @@
     "project/Rosaceae_fruit_type/ags353流程记录.md",
     "Diary/week/2026年第47周-2026-11-16.md",
     "project/Rosaceae_ILS/2.核质冲突/PhyloNetwork.md",
-    "Diary/diary/2026-11-17 星期二.md",
     "Pyphlawd assigned the same marker to different clusters.pdf",
     "project/nzp581C.tmp",
     "project/Genome_assmble.zip",
