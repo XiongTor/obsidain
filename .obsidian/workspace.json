@@ -13,16 +13,31 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Diary/diary/2026-12-23 星期三.md",
-                "mode": "source",
+                "file": "Home.md",
+                "mode": "preview",
                 "source": false,
-                "backlinks": false
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "2026-12-23 星期三"
+              "title": "Home"
+            }
+          },
+          {
+            "id": "b7ac376e5d84ba3d",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.16.2"
+              },
+              "icon": "lucide-book-up",
+              "title": "版本说明 1.16.2"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -194,12 +209,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "e7a7b303c61786dc",
+  "active": "b7ac376e5d84ba3d",
   "lastOpenFiles": [
-    "Diary/diary/2026-12-24 星期四.md",
-    "Diary/diary/2026-12-23 星期三.md",
-    "Diary/diary/2026-12-21 星期一.md",
     "Home.md",
+    "Diary/diary/2026-12-23 星期三.md",
+    "Diary/diary/2026-12-24 星期四.md",
+    "Diary/diary/2026-12-21 星期一.md",
     "project/Rosaceae_fruit_type/科学问题与思路.md",
     "project/Rosaceae_fruit_type/1. 蔷薇科中桃亚科与蔷薇亚科果实类型的区别.md",
     "references/@The macroevolutionary singularity of snakes_2024.md",
