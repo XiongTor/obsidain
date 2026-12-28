@@ -23,21 +23,8 @@
               "icon": "lucide-file",
               "title": "Home"
             }
-          },
-          {
-            "id": "b7ac376e5d84ba3d",
-            "type": "leaf",
-            "state": {
-              "type": "release-notes",
-              "state": {
-                "currentVersion": "1.16.2"
-              },
-              "icon": "lucide-book-up",
-              "title": "版本说明 1.16.2"
-            }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -209,11 +196,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "b7ac376e5d84ba3d",
+  "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "Home.md",
     "Diary/diary/2026-12-23 星期三.md",
     "Diary/diary/2026-12-24 星期四.md",
+    "Home.md",
     "Diary/diary/2026-12-21 星期一.md",
     "project/Rosaceae_fruit_type/科学问题与思路.md",
     "project/Rosaceae_fruit_type/1. 蔷薇科中桃亚科与蔷薇亚科果实类型的区别.md",
