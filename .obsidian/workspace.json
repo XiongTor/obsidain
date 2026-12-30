@@ -13,15 +13,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Home.md",
-                "mode": "preview",
+                "file": "project/Genome_assmble/03_基因组校正及质量评估.md",
+                "mode": "source",
                 "source": false,
                 "backlinks": null,
                 "propertiesDisplay": null,
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Home"
+              "title": "03_基因组校正及质量评估"
             }
           }
         ]
@@ -198,11 +198,15 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "project/Genome_assmble/04_基因组注释.md",
+    "project/Genome_assmble/03_基因组校正及质量评估.md",
+    "project/Genome_assmble/02_基因组组装.md",
+    "project/Genome_assmble/01-基因组survey评估(1).md",
+    "Home.md",
     "Diary/week/2026年第52周-2026-12-21.md",
     "Diary/diary/2026-12-21 星期一.md",
     "Diary/diary/2026-12-23 星期三.md",
     "Diary/diary/2026-12-24 星期四.md",
-    "Home.md",
     "project/Rosaceae_fruit_type/1. 蔷薇科中桃亚科与蔷薇亚科果实类型的区别.md",
     "project/Rosaceae_fruit_type/科学问题与思路.md",
     "references/@The macroevolutionary singularity of snakes_2024.md",
@@ -221,10 +225,6 @@
     "Diary/diary/2026-12-08 星期二.md",
     "Diary/week/2026年第49周-2026-11-30.md",
     "未命名.canvas",
-    "project/Rosaceae_ILS/流程记录/模拟数据测试单个基因的IH强度.md",
-    "project/Rosaceae_ILS/流程记录/模拟数据测试单个基因的ILS强度.md",
-    "project/Rosaceae_ILS/流程记录/AGS353.md",
-    "Diary/diary/2026-12-04 星期五.md",
     "imag/02-1-treePL流程简介/file-20261127202951444.png",
     "imag/02-1-treePL流程简介/treepl_principle.png",
     "imag/02-1-treePL流程简介",
