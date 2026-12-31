@@ -13,15 +13,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "project/Genome_assmble/02_基因组组装.md",
-                "mode": "source",
+                "file": "Home.md",
+                "mode": "preview",
                 "source": false,
                 "backlinks": null,
                 "propertiesDisplay": null,
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "02_基因组组装"
+              "title": "Home"
             }
           }
         ]
@@ -181,8 +181,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 234.5,
-    "collapsed": true
+    "width": 234.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -199,8 +198,10 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "project/Genome_assmble/01-基因组survey评估(1).md",
+    "Diary/diary/2026-12-31 星期四.md",
+    "Diary/week/2027年第01周-2027-01-04.md",
     "project/Genome_assmble/02_基因组组装.md",
+    "project/Genome_assmble/01-基因组survey评估(1).md",
     "project/Genome_assmble/03_基因组校正及质量评估.md",
     "project/Genome_assmble/04_基因组注释.md",
     "Home.md",
@@ -223,8 +224,6 @@
     "project/Rosaceae_fruit_type/01-data_download/化石记录文献核查.md",
     "project/Rosaceae_fruit_type/01-data_download/PyNCBIminer_NG批量抓取下载叶绿体数据.md",
     "project/Rosaceae_fruit_type/01-data_download/PyNCBIminer_NG批量下载其它片段.md",
-    "Diary/diary/2026-12-08 星期二.md",
-    "Diary/week/2026年第49周-2026-11-30.md",
     "未命名.canvas",
     "imag/02-1-treePL流程简介/file-20261127202951444.png",
     "imag/02-1-treePL流程简介/treepl_principle.png",
