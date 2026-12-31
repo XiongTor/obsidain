@@ -13,15 +13,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Home.md",
-                "mode": "preview",
+                "file": "Diary/diary/2026-12-31 星期四.md",
+                "mode": "source",
                 "source": false,
                 "backlinks": null,
                 "propertiesDisplay": null,
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Home"
+              "title": "2026-12-31 星期四"
             }
           }
         ]
@@ -198,9 +198,9 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "Home.md",
     "project/Genome_assmble/02_基因组组装.md",
     "project/Genome_assmble/03_基因组校正及质量评估.md",
-    "Home.md",
     "Diary/diary/2026-12-31 星期四.md",
     "Diary/week/2027年第01周-2027-01-04.md",
     "project/Genome_assmble/01-基因组survey评估(1).md",
